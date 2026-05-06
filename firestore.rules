@@ -1,0 +1,122 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isTimestampField(fieldName) {
+      return !(fieldName in request.resource.data) || request.resource.data[fieldName] is timestamp;
+    }
+
+    function isNullableStringField(fieldName) {
+      return (fieldName in request.resource.data) &&
+        (
+          request.resource.data[fieldName] == null ||
+          request.resource.data[fieldName] is string
+        );
+    }
+
+    function isNullableIntField(fieldName) {
+      return (fieldName in request.resource.data) &&
+        (
+          request.resource.data[fieldName] == null ||
+          request.resource.data[fieldName] is int
+        );
+    }
+
+    function isUserDocShape(userId) {
+      return request.resource.data.keys().hasOnly([
+        'fullName',
+        'email',
+        'createdAt',
+        'updatedAt',
+        'usageStatsUserCountedAt'
+      ]) &&
+      request.resource.data.fullName is string &&
+      request.resource.data.fullName.size() > 0 &&
+      request.resource.data.fullName.size() <= 120 &&
+      request.resource.data.email is string &&
+      request.resource.data.email == request.auth.token.email &&
+      isTimestampField('createdAt') &&
+      isTimestampField('updatedAt') &&
+      isTimestampField('usageStatsUserCountedAt');
+    }
+
+    function isStatsValue(fieldName) {
+      return !(fieldName in request.resource.data) ||
+        request.resource.data[fieldName] is int;
+    }
+
+    function isNonDecreasingStat(fieldName) {
+      return !(fieldName in request.resource.data) ||
+        !(fieldName in resource.data) ||
+        request.resource.data[fieldName] >= resource.data[fieldName];
+    }
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId) && isUserDocShape(userId);
+      allow delete: if false;
+    }
+
+    match /analysis_events/{analysisId} {
+      allow create: if isSignedIn() &&
+        request.resource.data.keys().hasAll([
+          'userId',
+          'fileName',
+          'role',
+          'status',
+          'overallScore'
+        ]) &&
+        request.resource.data.keys().hasOnly([
+          'userId',
+          'fileName',
+          'role',
+          'status',
+          'overallScore'
+        ]) &&
+        (
+          request.resource.data.userId == null ||
+          request.resource.data.userId == request.auth.uid
+        ) &&
+        isNullableStringField('userId') &&
+        isNullableStringField('fileName') &&
+        isNullableStringField('role') &&
+        request.resource.data.status is string &&
+        (
+          request.resource.data.status == 'completed' ||
+          request.resource.data.status == 'failed'
+        ) &&
+        isNullableIntField('overallScore');
+
+      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    match /app_stats/usage {
+      allow read: if true;
+      allow create, update: if isSignedIn() &&
+        request.resource.data.keys().hasOnly([
+          'totalAnalyses',
+          'totalUsers',
+          'updatedAt'
+        ]) &&
+        isStatsValue('totalAnalyses') &&
+        isStatsValue('totalUsers') &&
+        isTimestampField('updatedAt') &&
+        isNonDecreasingStat('totalAnalyses') &&
+        isNonDecreasingStat('totalUsers');
+      allow delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

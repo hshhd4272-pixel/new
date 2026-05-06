@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload CV - ResumeIQ Resume Review</title>
+  <meta name="description" content="Upload your resume for a fast rules-based review. Get ATS checks, skill gaps, and practical improvement tips.">
+  <link rel="icon" type="image/png" href="assets/cv.png">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="upload.css">
+</head>
+<body>
+  <div id="mainNav"></div>
+  <div class="page-wrapper upload-page">
+    <div class="upload-bg">
+      <div class="upload-bg-orb upload-bg-orb-1"></div>
+      <div class="upload-bg-orb upload-bg-orb-2"></div>
+    </div>
+
+    <div class="container upload-container">
+      <div class="upload-header">
+        <div class="upload-header-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          Upload and Review
+        </div>
+        <h1>Review your CV</h1>
+        <p>Choose the role you are targeting, upload your resume, and get a fast structural review with clear next steps.</p>
+      </div>
+
+      <div class="upload-layout">
+        <div class="upload-main">
+          <div class="upload-card">
+            <form id="uploadForm" class="upload-form">
+              <div class="upload-section-head">
+                <div>
+                  <span class="upload-section-kicker">Step 1</span>
+                  <h2>Review settings</h2>
+                </div>
+                <p>Tell ResumeIQ what role you are aiming for so the analysis can stay focused.</p>
+              </div>
+
+              <div class="upload-form-fields upload-form-fields-spacing">
+                <div class="form-group">
+                  <label class="form-label" for="targetRole">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                    Target Role
+                  </label>
+                  <select id="targetRole" class="form-control"></select>
+
+                  <div id="domainWarning">
+                    <div class="warning-flex-row">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="warning-icon-spacing"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                      <div>
+                        <span class="warning-text-bold">This CV appears more aligned with <strong id="detectedRoleName">Role</strong> than your selected role.</span>
+                        <span class="warning-text-subtle">You can still continue with your selected role, but the review may be less targeted.</span>
+                        <button type="button" id="useDetectedRoleBtn" class="btn">Use detected role instead</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="upload-section-head upload-section-head-compact">
+                <div>
+                  <span class="upload-section-kicker">Step 2</span>
+                  <h2>Upload resume file</h2>
+                </div>
+                <p>PDF and DOCX work best. ResumeIQ validates the file before analysis begins.</p>
+              </div>
+
+              <label class="drop-zone" id="dropZone" for="fileInput" aria-label="Upload your CV">
+                <input type="file" id="fileInput" class="drop-zone-input" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+                <div class="drop-zone-visual">
+                  <div class="drop-zone-icon-ring">
+                    <div class="drop-zone-icon">
+                      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <h3 class="drop-zone-text">Drag and drop your CV here</h3>
+                  <p class="drop-zone-sub">or <span class="link">click to browse</span> from your device</p>
+                  <div class="drop-zone-formats">
+                    <span class="format-badge">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                      PDF
+                    </span>
+                    <span class="format-badge">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                      DOCX
+                    </span>
+                    <span class="format-badge format-badge-size">Max 5MB</span>
+                  </div>
+                </div>
+              </label>
+
+              <div class="file-preview" id="filePreview">
+                <div class="file-preview-left">
+                  <div class="file-preview-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                  </div>
+                  <div class="file-preview-info">
+                    <div class="file-preview-name" id="fileName">Resume.pdf</div>
+                    <div class="file-preview-size" id="fileSize">1.2 MB</div>
+                  </div>
+                </div>
+                <div class="file-preview-status">
+                  <span class="file-preview-ready" id="filePreviewStatus" data-state="idle">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span id="filePreviewStatusText">Ready</span>
+                  </span>
+                  <button class="file-preview-remove" id="removeFile" type="button" title="Remove file">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="upload-progress" id="uploadProgress">
+                <div class="upload-progress-header">
+                  <div class="upload-progress-label">
+                    <div class="upload-progress-spinner"></div>
+                    <span>Preparing your review...</span>
+                  </div>
+                  <span class="upload-progress-pct" id="uploadProgressPct">0%</span>
+                </div>
+                <div class="upload-progress-bar-wrap">
+                  <div id="uploadProgressBar" class="upload-progress-bar"></div>
+                </div>
+              </div>
+
+              <div class="upload-submit-area">
+                <div id="validationError">
+                  <div class="error-flex-row">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="error-icon-spacing"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    <div>
+                      <h4 class="error-title">Validation Failed</h4>
+                      <p class="error-desc">This CV does not match any supported job roles. Please upload a CV related to one of the supported roles.</p>
+                      <p class="error-roles">Supported roles include: Software Engineer, Frontend Developer, Backend Developer, Full Stack Developer, Data Analyst, Data Scientist, Project Manager, Product Manager, Marketing Specialist, UI/UX Designer, Accountant.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="submit" id="uploadSubmit" class="upload-submit-btn" disabled>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                  </svg>
+                  Analyze My CV
+                </button>
+
+                <p class="upload-note">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                  Your resume content is processed in this browser session. ResumeIQ keeps minimal account-linked usage metadata for completed reviews, but it does not keep a browsable upload history in the app. By uploading, you confirm you have permission to analyze this resume.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <aside class="upload-sidebar">
+          <div class="upload-side-card upload-side-card-highlight">
+            <span class="upload-side-kicker">What happens next</span>
+            <h3>Your review stays focused</h3>
+            <p>ResumeIQ validates the file first, then checks structure, content quality, and role alignment before building the final report.</p>
+            <div class="upload-side-list">
+              <div class="upload-side-list-item">
+                <strong>Role-aware review</strong>
+                <span>Targeting matters. The chosen role helps the analysis stay relevant.</span>
+              </div>
+              <div class="upload-side-list-item">
+                <strong>Readable file check</strong>
+                <span>Unreadable or unsupported files are stopped before analysis starts.</span>
+              </div>
+              <div class="upload-side-list-item">
+                <strong>Actionable output</strong>
+                <span>You get strengths, weak areas, and the next actions to take.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="upload-side-card">
+            <span class="upload-side-kicker">Tips</span>
+            <div class="upload-tips">
+              <div class="upload-tip">
+                <div class="upload-tip-icon upload-tip-icon-blue">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                </div>
+                <div>
+                  <h4>Keep it standard</h4>
+                  <p>PDF and DOCX formats give the most reliable parsing results.</p>
+                </div>
+              </div>
+
+              <div class="upload-tip">
+                <div class="upload-tip-icon upload-tip-icon-green">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <div>
+                  <h4>Select the right role</h4>
+                  <p>Choosing the right target role makes the feedback sharper and more useful.</p>
+                </div>
+              </div>
+
+              <div class="upload-tip">
+                <div class="upload-tip-icon upload-tip-icon-purple">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                </div>
+                <div>
+                  <h4>Re-upload anytime</h4>
+                  <p>Refine the CV and run the review again to compare the next version.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.21/mammoth.browser.min.js"></script>
+  <script src="main.js"></script>
+  <script src="analysis-engine.js"></script>
+  <script src="upload.js"></script>
+</body>
+</html>

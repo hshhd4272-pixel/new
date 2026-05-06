@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResumeIQ - Rules-Based Resume Review | Get Application-Ready Faster</title>
+  <meta name="description" content="Upload your resume and get a fast rules-based review with ATS checks, skill gap detection, and practical improvement tips.">
+  <link rel="icon" type="image/png" href="assets/cv.png">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <div id="mainNav"></div>
+  <div class="page-wrapper">
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-grid-overlay"></div>
+      </div>
+
+      <div class="container hero-shell">
+        <div class="hero-copy">
+          <div class="hero-badge reveal">
+            <span class="hero-badge-pulse"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            Rules-Based Review
+          </div>
+
+          <h1 class="hero-title reveal">
+            Transform your CV into a <span class="hero-gradient-text">career advantage</span>
+          </h1>
+
+          <p class="hero-desc reveal">
+            ResumeIQ gives you a focused review of your resume - score, structural checks, strengths, weak spots, and next steps - so you can improve with confidence before you apply.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="upload.html" class="btn btn-hero-primary" id="heroCta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              Analyze My CV
+            </a>
+            <a href="#how-it-works" class="btn btn-hero-secondary">
+              See How It Works
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-stats reveal">
+            <div class="hero-stat">
+              <div class="hero-stat-num" data-count="0" data-stat="totalAnalyses">0</div>
+              <div class="hero-stat-label">CVs Reviewed</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <div class="hero-stat-num" data-count="11" data-suffix="">0</div>
+              <div class="hero-stat-label">Supported Roles</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <div class="hero-stat-num" data-count="2" data-suffix="">0</div>
+              <div class="hero-stat-label">Accepted File Types</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-preview reveal">
+          <div class="hero-preview-card">
+            <div class="hero-preview-top">
+              <div>
+                <p class="hero-preview-eyebrow">Latest analysis snapshot</p>
+                <h3>See the kind of guidance you will get</h3>
+              </div>
+              <span class="hero-preview-chip">Report preview</span>
+            </div>
+
+            <div class="hero-preview-score">
+              <div class="hero-preview-ring">
+                <span>86</span>
+              </div>
+              <div class="hero-preview-score-copy">
+                <div class="hero-preview-score-label">Completeness score</div>
+                <p>Strong structure, clear experience, and a few targeted updates to improve role fit.</p>
+              </div>
+            </div>
+
+            <div class="hero-preview-list">
+              <div class="hero-preview-item success">
+                <span class="hero-preview-item-dot"></span>
+                <div>
+                  <strong>Top strength</strong>
+                  <p>Experience bullets use action verbs and measurable results.</p>
+                </div>
+              </div>
+              <div class="hero-preview-item warning">
+                <span class="hero-preview-item-dot"></span>
+                <div>
+                  <strong>Main gap</strong>
+                  <p>Keyword coverage can be improved for the chosen target role.</p>
+                </div>
+              </div>
+              <div class="hero-preview-item info">
+                <span class="hero-preview-item-dot"></span>
+                <div>
+                  <strong>Next action</strong>
+                  <p>Tighten the summary and expand the skills section with role-specific terms.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-preview-footer">
+              <div class="hero-preview-metric">
+                <span>5 / 5</span>
+                <small>core sections detected</small>
+              </div>
+              <div class="hero-preview-metric">
+                <span>3</span>
+                <small>priority actions</small>
+              </div>
+              <div class="hero-preview-metric">
+                <span>Instant</span>
+                <small>browser-based review</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section platform-section" id="platform">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-chip">What We Do</span>
+          <h2 class="section-title">One upload. Complete insight.</h2>
+          <p class="section-desc">Our rules-based review engine checks the sections and role signals hiring teams often screen first, then turns that review into clear feedback you can act on.</p>
+        </div>
+
+        <div class="platform-grid">
+          <div class="platform-card reveal">
+            <div class="platform-card-icon platform-card-icon-indigo">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3>Deep Content Analysis</h3>
+            <p>We parse every major section - experience, education, skills, and summary - and evaluate clarity, relevance, and impact.</p>
+          </div>
+
+          <div class="platform-card reveal">
+            <div class="platform-card-icon platform-card-icon-emerald">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>ATS Compatibility Checks</h3>
+            <p>Catch missing sections, weak keyword targeting, and structural gaps before your resume reaches recruiters.</p>
+          </div>
+
+          <div class="platform-card reveal">
+            <div class="platform-card-icon platform-card-icon-amber">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <h3>Actionable Suggestions</h3>
+            <p>Get focused improvements that tell you what to keep, what to fix, and where to spend effort next.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-chip">What You Get</span>
+          <h2 class="section-title">Everything you need after one analysis</h2>
+          <p class="section-desc">ResumeIQ turns one upload into a practical review you can understand quickly and improve from immediately.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap feature-icon-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>CV Score</h3>
+            <p>Understand your current readiness at a glance with a single score anchored in structure and content quality.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap feature-icon-green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>Strengths and Weaknesses</h3>
+            <p>See exactly what is already working well and which parts of the resume are holding you back.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap feature-icon-amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3>ATS Compatibility</h3>
+            <p>Get a clearer view of whether your resume communicates the right signals for the role you want.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap feature-icon-purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+            </div>
+            <h3>Skill Gap Visibility</h3>
+            <p>Spot missing or underrepresented capabilities so you can align your CV more closely with the target role.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap feature-icon-teal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Clear Result Summary</h3>
+            <p>Review the most important findings first without digging through a wall of text or cluttered analytics.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon-wrap feature-icon-rose">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Actionable Next Steps</h3>
+            <p>Finish with concrete suggestions you can apply before you send the next application.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section preview-section" id="report-preview">
+      <div class="container preview-layout">
+        <div class="preview-copy reveal">
+          <span class="section-chip">Report Preview</span>
+          <h2 class="section-title">A report built for fast decisions</h2>
+          <p class="section-desc preview-desc">The layout is designed to tell you what matters first: your score, what is already strong, what needs work, and what to do next.</p>
+
+          <div class="preview-highlights">
+            <div class="preview-highlight">
+              <strong>Understand your status instantly</strong>
+              <span>See readiness at a glance instead of digging through a long report.</span>
+            </div>
+            <div class="preview-highlight">
+              <strong>Focus on the biggest wins first</strong>
+              <span>Strengths, weak areas, and actions are separated into clear groups.</span>
+            </div>
+            <div class="preview-highlight">
+              <strong>Improve with direction</strong>
+              <span>Every review ends with practical changes you can make before the next upload.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="preview-card-shell reveal">
+          <div class="preview-card">
+            <div class="preview-card-header">
+              <div>
+                <p class="preview-card-kicker">Example report</p>
+                <h3>Frontend Developer CV</h3>
+              </div>
+              <span class="preview-card-badge">Good</span>
+            </div>
+
+            <div class="preview-card-score">
+              <div class="preview-card-score-ring">82</div>
+              <div class="preview-card-score-copy">
+                <strong>Strong foundation</strong>
+                <p>Clear structure, presentable experience, and a few missing keywords for role targeting.</p>
+              </div>
+            </div>
+
+            <div class="preview-card-grid">
+              <div class="preview-mini-card">
+                <span>Strengths</span>
+                <ul>
+                  <li>Clear section structure</li>
+                  <li>Good project visibility</li>
+                </ul>
+              </div>
+              <div class="preview-mini-card">
+                <span>Needs attention</span>
+                <ul>
+                  <li>Summary is too generic</li>
+                  <li>Missing role keywords</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="preview-action-strip">
+              <span class="preview-action-pill">Add targeted summary</span>
+              <span class="preview-action-pill">Improve metrics</span>
+              <span class="preview-action-pill">Expand skills section</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-works-section" id="how-it-works">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-chip">How It Works</span>
+          <h2 class="section-title">How it works in 3 simple steps</h2>
+          <p class="section-desc">The flow stays simple: upload, review, improve.</p>
+        </div>
+
+        <div class="steps-timeline">
+          <div class="steps-line"></div>
+
+          <div class="step-item reveal">
+            <div class="step-number"><span>1</span></div>
+            <div class="step-content">
+              <h4>Upload Your CV</h4>
+              <p>Drag and drop your resume in PDF or DOCX format and choose the target role you care about.</p>
+            </div>
+          </div>
+
+          <div class="step-item reveal">
+            <div class="step-number"><span>2</span></div>
+            <div class="step-content">
+              <h4>Get an Instant Review</h4>
+              <p>ResumeIQ checks structure, content quality, section coverage, and role alignment in one pass.</p>
+            </div>
+          </div>
+
+          <div class="step-item reveal">
+            <div class="step-number"><span>3</span></div>
+            <div class="step-content">
+              <h4>Improve and Re-upload</h4>
+              <p>Use the recommendations to sharpen weak areas, then run another analysis when you are ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust-section" id="trust">
+      <div class="trust-bg-glow"></div>
+      <div class="container trust-inner">
+        <div class="text-center reveal">
+          <span class="section-chip section-chip-light">Why ResumeIQ</span>
+          <h2 class="trust-title">Built for focused resume improvement</h2>
+        <p class="trust-desc">ResumeIQ gives graduates and professionals a fast, practical review they can use before the next application.</p>
+        </div>
+
+        <div class="trust-stats reveal">
+          <div class="trust-stat">
+            <div class="trust-stat-num" data-count="0" data-stat="totalAnalyses">0</div>
+            <div class="trust-stat-label">CVs Reviewed</div>
+          </div>
+          <div class="trust-stat">
+            <div class="trust-stat-num" data-count="11" data-suffix="">0</div>
+            <div class="trust-stat-label">Supported Roles</div>
+          </div>
+          <div class="trust-stat">
+            <div class="trust-stat-num" data-count="2" data-suffix="">0</div>
+            <div class="trust-stat-label">Accepted File Types</div>
+          </div>
+          <div class="trust-stat">
+            <div class="trust-stat-num" data-count="5" data-suffix=" MB">0</div>
+            <div class="trust-stat-label">Max File Size</div>
+          </div>
+        </div>
+
+        <div class="trust-benefits reveal">
+          <div class="trust-benefit">
+            <div class="trust-benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            </div>
+            <div>
+              <h4>Clear Data Handling</h4>
+              <p>Your resume content stays in this browser session. ResumeIQ stores only minimal account-linked usage metadata, such as completed analysis events and aggregate counts, to measure activity.</p>
+            </div>
+          </div>
+
+          <div class="trust-benefit">
+            <div class="trust-benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>Results in Seconds</h4>
+              <p>No waiting. ResumeIQ keeps the review fast so you can move from upload to action quickly.</p>
+            </div>
+          </div>
+
+          <div class="trust-benefit">
+            <div class="trust-benefit-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h4>Focused and Practical</h4>
+              <p>The experience is built to highlight the most useful next steps, not overwhelm you with noisy metrics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal" id="cta">
+      <div class="container cta-inner">
+        <h2>Ready to improve your CV?</h2>
+        <p>Upload your resume now and get clear, rules-based feedback in seconds. It is free to try.</p>
+        <div class="cta-actions" id="ctaActions">
+          <a href="upload.html" class="btn btn-cta-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Get Started Free
+          </a>
+          <a href="register.html" class="btn btn-cta-secondary">Create Account</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <div class="footer-logo-icon">
+              <img src="assets/cv.png" alt="ResumeIQ logo">
+            </div>
+            ResumeIQ
+          </a>
+          <p class="footer-tagline">Rules-based resume review for job seekers who want to stand out.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="upload.html">Upload CV</a>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Account</h5>
+          <a href="login.html">Log In</a>
+          <a href="register.html">Sign Up</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>More</h5>
+          <a href="#trust">About</a>
+          <a href="#trust">Data Handling</a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="footer-bottom">
+          <span>&copy; 2025 ResumeIQ. Built as a graduation project.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="landing.js"></script>
+</body>
+</html>

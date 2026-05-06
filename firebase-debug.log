@@ -1,0 +1,100 @@
+[debug] [2026-04-20T21:04:49.322Z] ----------------------------------------------------------------------
+[debug] [2026-04-20T21:04:49.324Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:exec --only firestore echo ok
+[debug] [2026-04-20T21:04:49.325Z] CLI Version:   15.10.0
+[debug] [2026-04-20T21:04:49.325Z] Platform:      win32
+[debug] [2026-04-20T21:04:49.325Z] Node Version:  v25.6.1
+[debug] [2026-04-20T21:04:49.325Z] Time:          Tue Apr 21 2026 00:04:49 GMT+0300 (GMT+03:00)
+[debug] [2026-04-20T21:04:49.325Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-20T21:04:49.327Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-04-20T21:04:50.394Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-20T21:04:50.394Z] > authorizing via signed-in user (mahmoodaktham90@gmail.com)
+[debug] [2026-04-20T21:04:50.407Z] Error: EPERM: operation not permitted, open 'C:\Users\mahmo\.config\configstore\firebase-tools.json.4021360595'
+    at Object.openSync (node:fs:555:18)
+    at writeFile.writeFileSync [as sync] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\write-file-atomic\index.js:205:13)
+    at set all (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:61:20)
+    at Configstore.set (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:91:12)
+    at session (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:181:39)
+    at emulatorSession (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:160:12)
+    at trackEmulator (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:72:21)
+    at Command.<anonymous> (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:101:48)
+    at Command.listener [as _actionHandler] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:413:31)
+    at Command._parseCommand (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:914:14)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-04-20T21:04:50.407Z] Error: EPERM: operation not permitted, open 'C:\Users\mahmo\.config\configstore\firebase-tools.json.2548404658'
+    at Object.openSync (node:fs:555:18)
+    at writeFile.writeFileSync [as sync] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\write-file-atomic\index.js:205:13)
+    at set all (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:61:20)
+    at Configstore.set (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:91:12)
+    at session (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:181:39)
+    at emulatorSession (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:160:12)
+    at trackEmulator (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:72:21)
+    at C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:150:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-04-20T21:04:50.410Z] *** [apiv2] error from fetch(https://firebase-public.firebaseio.com/cli.json, {"headers":{},"method":"GET","agent":{"_events":{},"_eventsCount":2,"options":{"noDelay":true,"path":null},"requests":{},"sockets":{"firebase-public.firebaseio.com:443:::::::::::::::::::::":[]},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000,"cache":{"max":20,"maxSize":0,"maxEntrySize":0,"fetchMethod":null,"keyMap":{},"keyList":["https:+http://127.0.0.1:9",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"valList":[{"_events":{},"_eventsCount":2,"options":{},"requests":{},"sockets":{"firebase-public.firebaseio.com:443:::::::::::::::::::::":[]},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000,"proxy":"http://127.0.0.1:9/","proxyHeaders":{},"connectOpts":{"ALPNProtocols":["http/1.1"],"host":"127.0.0.1","port":9}},null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"next":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0,"9":0,"10":0,"11":0,"12":0,"13":0,"14":0,"15":0,"16":0,"17":0,"18":0,"19":0},"prev":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0,"9":0,"10":0,"11":0,"12":0,"13":0,"14":0,"15":0,"16":0,"17":0,"18":0,"19":0},"head":0,"tail":0,"free":{"heap":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0,"9":0,"10":0,"11":0,"12":0,"13":0,"14":0,"15":0,"16":0,"17":0,"18":0,"19":0},"length":0},"initialFill":1,"size":1,"disposeAfter":null,"disposed":null,"noDisposeOnSet":false,"noUpdateTTL":false,"noDeleteOnFetchRejection":false,"allowStaleOnFetchRejection":false,"allowStaleOnFetchAbort":false,"ignoreFetchAbort":false,"allowStale":false,"noDeleteOnStaleGet":false,"updateAgeOnGet":false,"updateAgeOnHas":false,"ttlResolution":1,"ttlAutopurge":false,"ttl":0},"httpAgent":{"_events":{},"_eventsCount":2,"options":{"noDelay":true,"path":null},"defaultPort":80,"protocol":"http:","requests":{},"sockets":{},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000},"httpsAgent":{"_events":{},"_eventsCount":2,"options":{"defaultPort":443,"protocol":"https:","noDelay":true,"path":null},"defaultPort":443,"protocol":"https:","requests":{},"sockets":{},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000,"maxCachedSessions":100,"_sessionCache":{"map":{},"list":[]}}}}): FetchError: request to https://firebase-public.firebaseio.com/cli.json failed, reason: connect ECONNREFUSED 127.0.0.1:9
+[warn] !  Unable to fetch the CLI MOTD and remote config. This is not a fatal error, but may indicate an issue with your network connection. 
+[debug] [2026-04-20T21:04:50.410Z] Failed to fetch MOTD FirebaseError: Failed to make request to https://firebase-public.firebaseio.com/cli.json
+[debug] [2026-04-20T21:04:50.689Z] Error: EPERM: operation not permitted, open 'C:\Users\mahmo\.config\configstore\firebase-tools.json.3507138839'
+    at Object.openSync (node:fs:555:18)
+    at writeFile.writeFileSync [as sync] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\write-file-atomic\index.js:205:13)
+    at set all (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:61:20)
+    at Configstore.delete (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:101:12)
+    at process.<anonymous> (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\cli.js:65:45)
+    at process.emit (node:events:520:22)
+    at process.exit (node:internal/process/per_thread:236:15)
+    at Timeout._onTimeout (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\errorOut.js:20:17)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+[debug] [2026-04-20T21:05:04.168Z] ----------------------------------------------------------------------
+[debug] [2026-04-20T21:05:04.171Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:exec --only firestore echo ok
+[debug] [2026-04-20T21:05:04.171Z] CLI Version:   15.10.0
+[debug] [2026-04-20T21:05:04.171Z] Platform:      win32
+[debug] [2026-04-20T21:05:04.171Z] Node Version:  v25.6.1
+[debug] [2026-04-20T21:05:04.171Z] Time:          Tue Apr 21 2026 00:05:04 GMT+0300 (GMT+03:00)
+[debug] [2026-04-20T21:05:04.171Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-20T21:05:04.173Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-04-20T21:05:05.242Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-20T21:05:05.243Z] > authorizing via signed-in user (mahmoodaktham90@gmail.com)
+[debug] [2026-04-20T21:05:05.253Z] Error: EPERM: operation not permitted, open 'C:\Users\mahmo\.config\configstore\firebase-tools.json.400483155'
+    at Object.openSync (node:fs:555:18)
+    at writeFile.writeFileSync [as sync] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\write-file-atomic\index.js:205:13)
+    at set all (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:61:20)
+    at Configstore.set (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:91:12)
+    at session (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:181:39)
+    at emulatorSession (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:160:12)
+    at trackEmulator (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:72:21)
+    at Command.<anonymous> (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:101:48)
+    at Command.listener [as _actionHandler] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:413:31)
+    at Command._parseCommand (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:914:14)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-04-20T21:05:05.254Z] Error: EPERM: operation not permitted, open 'C:\Users\mahmo\.config\configstore\firebase-tools.json.2809476410'
+    at Object.openSync (node:fs:555:18)
+    at writeFile.writeFileSync [as sync] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\write-file-atomic\index.js:205:13)
+    at set all (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:61:20)
+    at Configstore.set (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:91:12)
+    at session (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:181:39)
+    at emulatorSession (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:160:12)
+    at trackEmulator (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\track.js:72:21)
+    at C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:150:53
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-04-20T21:05:05.256Z] *** [apiv2] error from fetch(https://firebase-public.firebaseio.com/cli.json, {"headers":{},"method":"GET","agent":{"_events":{},"_eventsCount":2,"options":{"noDelay":true,"path":null},"requests":{},"sockets":{"firebase-public.firebaseio.com:443:::::::::::::::::::::":[]},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000,"cache":{"max":20,"maxSize":0,"maxEntrySize":0,"fetchMethod":null,"keyMap":{},"keyList":["https:+http://127.0.0.1:9",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"valList":[{"_events":{},"_eventsCount":2,"options":{},"requests":{},"sockets":{"firebase-public.firebaseio.com:443:::::::::::::::::::::":[]},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000,"proxy":"http://127.0.0.1:9/","proxyHeaders":{},"connectOpts":{"ALPNProtocols":["http/1.1"],"host":"127.0.0.1","port":9}},null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"next":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0,"9":0,"10":0,"11":0,"12":0,"13":0,"14":0,"15":0,"16":0,"17":0,"18":0,"19":0},"prev":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0,"9":0,"10":0,"11":0,"12":0,"13":0,"14":0,"15":0,"16":0,"17":0,"18":0,"19":0},"head":0,"tail":0,"free":{"heap":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"8":0,"9":0,"10":0,"11":0,"12":0,"13":0,"14":0,"15":0,"16":0,"17":0,"18":0,"19":0},"length":0},"initialFill":1,"size":1,"disposeAfter":null,"disposed":null,"noDisposeOnSet":false,"noUpdateTTL":false,"noDeleteOnFetchRejection":false,"allowStaleOnFetchRejection":false,"allowStaleOnFetchAbort":false,"ignoreFetchAbort":false,"allowStale":false,"noDeleteOnStaleGet":false,"updateAgeOnGet":false,"updateAgeOnHas":false,"ttlResolution":1,"ttlAutopurge":false,"ttl":0},"httpAgent":{"_events":{},"_eventsCount":2,"options":{"noDelay":true,"path":null},"defaultPort":80,"protocol":"http:","requests":{},"sockets":{},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000},"httpsAgent":{"_events":{},"_eventsCount":2,"options":{"defaultPort":443,"protocol":"https:","noDelay":true,"path":null},"defaultPort":443,"protocol":"https:","requests":{},"sockets":{},"freeSockets":{},"keepAliveMsecs":1000,"keepAlive":false,"maxSockets":null,"maxFreeSockets":256,"scheduling":"lifo","maxTotalSockets":null,"totalSocketCount":0,"agentKeepAliveTimeoutBuffer":1000,"maxCachedSessions":100,"_sessionCache":{"map":{},"list":[]}}}}): FetchError: request to https://firebase-public.firebaseio.com/cli.json failed, reason: connect ECONNREFUSED 127.0.0.1:9
+[warn] !  Unable to fetch the CLI MOTD and remote config. This is not a fatal error, but may indicate an issue with your network connection. 
+[debug] [2026-04-20T21:05:05.256Z] Failed to fetch MOTD FirebaseError: Failed to make request to https://firebase-public.firebaseio.com/cli.json
+[debug] [2026-04-20T21:05:05.510Z] Error: EPERM: operation not permitted, open 'C:\Users\mahmo\.config\configstore\firebase-tools.json.1455620359'
+    at Object.openSync (node:fs:555:18)
+    at writeFile.writeFileSync [as sync] (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\write-file-atomic\index.js:205:13)
+    at set all (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:61:20)
+    at Configstore.delete (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\configstore\index.js:101:12)
+    at process.<anonymous> (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\cli.js:65:45)
+    at process.emit (node:events:520:22)
+    at process.exit (node:internal/process/per_thread:236:15)
+    at Timeout._onTimeout (C:\Users\mahmo\AppData\Roaming\npm\node_modules\firebase-tools\lib\errorOut.js:20:17)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)

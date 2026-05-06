@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - ResumeIQ</title>
+  <link rel="icon" type="image/png" href="assets/cv.png">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <div id="mainNav"></div>
+
+  <div class="page-wrapper profile-page">
+    <div class="container profile-container">
+      <div id="authContent">
+        <div class="profile-page-head">
+          <span class="profile-page-kicker">Account</span>
+          <h1>Profile settings</h1>
+          <p>Manage your account details and keep your ResumeIQ profile up to date.</p>
+        </div>
+
+        <div class="profile-layout">
+          <div class="profile-main">
+            <div class="profile-card profile-card-main">
+              <div class="profile-cover"></div>
+
+              <div class="profile-header">
+                <div class="profile-avatar-wrapper">
+                  <div class="profile-avatar-circle" id="profileAvatarDisplay">U</div>
+                </div>
+              </div>
+
+              <div class="profile-identity">
+                <div class="profile-info">
+                  <h1 class="profile-name" id="profileNameDisplay">User Name</h1>
+                  <p class="profile-email" id="profileEmailDisplay">user@example.com</p>
+                </div>
+                <div class="profile-account-pill">ResumeIQ account</div>
+              </div>
+
+              <div class="profile-form">
+                <div class="profile-form-header">
+                  <h3>Personal information</h3>
+                  <p class="text-muted text-sm">These details are used across your ResumeIQ experience.</p>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="inputName">Full Name</label>
+                    <input type="text" class="form-control" id="inputName" value="">
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="inputEmail">Email Address</label>
+                    <input type="email" class="form-control" id="inputEmail" value="" readonly>
+                  </div>
+                </div>
+
+                <div class="profile-actions">
+                  <button class="btn btn-primary" id="saveProfileBtn" type="button">
+                    Save Changes
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="profile-sidebar">
+            <div class="profile-card profile-card-side">
+              <div class="profile-side-header">
+                <h3>Account access</h3>
+                <p>Manage the current session for this account.</p>
+              </div>
+
+              <div class="danger-row">
+                <div class="danger-info">
+                  <h4>Log out</h4>
+                  <p>End your current session safely on this device.</p>
+                </div>
+                <button class="btn btn-secondary" id="profileLogoutBtn" type="button">Log out</button>
+              </div>
+            </div>
+
+            <div class="profile-card profile-card-side profile-card-note">
+              <div class="profile-side-header">
+                <h3>Need another review?</h3>
+                <p>Run a fresh analysis anytime after updating your CV.</p>
+              </div>
+              <a href="upload.html" class="btn btn-primary btn-block">Go to Upload</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="profile.js"></script>
+</body>
+</html>

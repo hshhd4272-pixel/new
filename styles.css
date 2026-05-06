@@ -1,0 +1,119 @@
+/* ============================================================
+   STYLES.CSS - Extracted inline styles and common utilities
+   ============================================================ */
+
+/* ─── NAVBAR / HEADER ─── */
+#ctaActions {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* ─── AUTH LOGIC (LOGIN/REGISTER) ─── */
+.auth-error-alert {
+  display: none;
+  margin-bottom: 16px;
+}
+.auth-footer-spacing {
+  margin-top: 24px;
+}
+
+/* ─── PROFILE COMPONENTS ─── */
+#authContent {
+  display: none;
+}
+/* User name and email color contrast */
+.profile-name {
+  color: #FFFFFF;
+}
+.profile-email {
+  color: rgba(255, 255, 255, 0.75);
+}
+.profile-section-header-spacing {
+  margin-bottom: var(--space-4);
+}
+/* ─── REPORT & UPLOAD COMPONENTS ─── */
+.report-page-spacing {
+  padding: 40px 0 80px 0;
+}
+.upload-divider-spacing {
+  margin-top: 10px;
+}
+.upload-form-fields-spacing {
+  margin-bottom: 24px;
+}
+#domainWarning {
+  display: none;
+  margin-top: 12px;
+  padding: 12px;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  border-radius: var(--radius-md);
+  font-size: 0.8125rem;
+  color: #92400E;
+  transition: all 0.3s ease;
+}
+.warning-flex-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.warning-icon-spacing {
+  margin-top: 1px;
+}
+.warning-text-bold {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 6px;
+}
+.warning-text-subtle {
+  display: block;
+  margin-bottom: 8px;
+  color: rgba(146, 64, 14, 0.82);
+  line-height: 1.5;
+}
+#useDetectedRoleBtn {
+  background: #fff;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  color: #92400E;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+#validationError {
+  display: none;
+  margin-bottom: 20px;
+  padding: 16px;
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  border-radius: var(--radius-md);
+  color: #991B1B;
+}
+.error-flex-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.error-icon-spacing {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.error-title {
+  margin: 0 0 6px 0;
+  font-size: 0.9375rem;
+  color: #7F1D1D;
+}
+.error-desc {
+  margin: 0 0 8px 0;
+  font-size: 0.8125rem;
+}
+.error-roles {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #991B1B;
+}
+
+/* ─── LOADING ANIMATIONS ─── */
+.loading-tip .tip-text {
+  transition: opacity 0.3s ease;
+}

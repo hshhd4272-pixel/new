@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviewing CV - ResumeIQ</title>
+  <meta name="description" content="Your CV is being reviewed by our parsing engine.">
+  <link rel="icon" type="image/png" href="assets/cv.png">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="loading.css">
+</head>
+<body>
+  <div class="loading-page">
+    <div class="loading-bg">
+      <div class="loading-bg-orb loading-bg-orb-1"></div>
+      <div class="loading-bg-orb loading-bg-orb-2"></div>
+    </div>
+
+    <div class="loading-container">
+      <div class="loading-shell">
+        <div class="loading-logo">
+          <div class="loading-logo-icon">
+            <img src="assets/cv.png" alt="ResumeIQ logo">
+          </div>
+          ResumeIQ
+        </div>
+
+        <div class="loading-intro">
+          <span class="loading-chip">Analysis in progress</span>
+          <h1>Reviewing your CV...</h1>
+          <p>We are reviewing your uploaded resume, applying the selected role rules, and preparing your report.</p>
+        </div>
+
+        <div class="loading-panel">
+          <div class="loading-ring-wrap">
+            <svg class="loading-ring-svg" viewBox="0 0 120 120">
+              <circle class="loading-ring-track" cx="60" cy="60" r="50"/>
+              <circle class="loading-ring-bg" cx="60" cy="60" r="50"/>
+              <circle class="loading-ring-fill" id="loadingRingFill" cx="60" cy="60" r="50"/>
+            </svg>
+            <div class="loading-ring-text">
+              <div class="loading-ring-pct" id="loadingPct">0%</div>
+              <div class="loading-ring-sub">Complete</div>
+            </div>
+          </div>
+
+          <div class="loading-main">
+            <div class="loading-status">
+              <h2 id="loadingStatusTitle">Reviewing your CV...</h2>
+              <p id="loadingStatusDesc">This will only take a few seconds</p>
+            </div>
+
+            <div class="loading-filename">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span id="loadingFilename">Document.pdf</span>
+            </div>
+
+            <div class="loading-steps" id="loadingSteps"></div>
+
+            <div class="loading-tip" id="loadingTip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <div class="tip-text"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+  <script src="analysis-engine.js"></script>
+  <script src="loading.js"></script>
+</body>
+</html>

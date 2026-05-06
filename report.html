@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis Report - ResumeIQ</title>
+  <meta name="description" content="Your detailed CV analysis report with actionable feedback.">
+  <link rel="icon" type="image/png" href="assets/cv.png">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <div id="mainNav"></div>
+
+  <div class="report-topbar">
+    <div class="container report-topbar-inner">
+      <div class="report-meta">
+        <h1 id="reportFilename">Your CV</h1>
+        <p id="reportSubtitle">Analyzing against target role...</p>
+      </div>
+
+      <div class="report-actions">
+        <a href="upload.html" class="btn btn-secondary btn-sm">Re-upload</a>
+        <button class="btn btn-primary btn-sm" id="printReportBtn" type="button" title="Use your browser print dialog to save this report as a PDF">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Print / Save as PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrapper report-page report-page-spacing">
+    <div class="container report-container">
+      <div id="reviewerDashboard">
+        <!-- Dashboard injected via report.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="report.js"></script>
+</body>
+</html>
